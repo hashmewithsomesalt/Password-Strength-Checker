@@ -13,4 +13,4 @@ A Python-based application that checks the strength of a given password using re
 
 ## How to Run
 ```bash
-python app.py
+python passwordstrengthchecker.py
